@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""THE WORLD -- Saturday 5 December 2026 (Fleet Proton).
+"""THE WORLD -- Saturday 5 December 2026 (Fleet Proton v2).
 
 One broadsheet page summing up the world's news of Saturday 5 December
-2026: 46 dated stories, 13 regions, 17 fields.
+2026: 32 dated stories, 13 hero cards, 6 continents + space.
+
+Winner-pattern rebuild of the v1 page: dated navy masthead, "Saturday in
+numbers" strip, "The day in UTC" timeline, lead story = Russian strikes
+kill 12 in Ukraine, big illustrated heroes.
 
 This program only copies the pre-rendered entry.png that ships in this
 repository to the output directory. Python standard library only, no
